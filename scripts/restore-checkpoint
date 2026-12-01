@@ -1,0 +1,6 @@
+cd ./Elevator-ElevatorController a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
+cd ./t9ecs-controlcenter a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
+cd ./cs460_project2 a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
+cd ./Elevator-Messages a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
+cd ./Elevator-Motion-Simulations-Mechanics a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
+cd ./CS460-Elevator-Control-System a5ba7fba9fcd3d2c4f4b5ee85b5273653d93d47c && git reset --hard  && cd ..
