@@ -16,7 +16,13 @@ restore-checkpoint:
 clean:
 	rm -rf repos
 
-build: build-doors
+build: build-doors build-command-center build-motion-mechanics
+	echo "success"
+
+build-motion-mechanics:
+	cd repos/Elevator-Motion* && make -f ../../builds/Elevator-Motion* build
+
+build-command-center:
 	cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System command-center
 
 run-passenger-facing-devices:
