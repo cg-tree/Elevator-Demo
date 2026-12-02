@@ -39,16 +39,16 @@ run-control-center:
 	echo "not implemented"
 
 run-command-center:
-	(cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System run-command-center PORT=7150)
+	(cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System run-command-center PORT=7150 &)
 
 build-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 door
 
 run-doors:
-	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT="7150")
+	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT="7150" &)
 
 run-elevator-controller:
-	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager)
+	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager &)
 	
 
 run-motion-mechanics:
