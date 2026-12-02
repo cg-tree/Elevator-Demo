@@ -49,4 +49,6 @@ run-elevator-controller:
 run-motion-mechanics:
 	echo "not implemented"
 
+run-router:build-elevator-controller
+	cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-router
 

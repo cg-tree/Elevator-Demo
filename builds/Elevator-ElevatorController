@@ -3,3 +3,6 @@ build:
 
 run-manager:
 	java -cp out elevatorcontroller/Manager
+
+run-router:
+	printf "start 7150\n" |java -cp out bus/BusCommands
