@@ -19,7 +19,7 @@ clean:
 build: build-doors build-command-center build-motion-mechanics build-elevator-controller
 	echo "success"
 run:run-router 
-	make run-subsystems #ensures router is running before launching subsystems
+	sleep 3 && make run-subsystems #ensures router is running before launching subsystems
 run-subsystems:run-motion-mechanics run-doors run-command-center run-elevator-controller
 	echo "running-subsystems"
 
