@@ -1,0 +1,17 @@
+command-center:
+	javac -d out/command-center src/CommandCenter/*.java
+router:
+	javac -d out/router src/Router/*.java
+harness-publish:
+	javac -d out/harness-publish src/HarnessPublish/*.java src/CommandCenter/ElevatorMessages.java
+harness-subscribe:
+	javac -d out/harness-subscribe src/HarnessSubscribe/*.java src/CommandCenter/ElevatorMessages.java
+
+harness:harness-publish harness-subscribe
+	echo "harness"
+
+run-command-center: command-center
+	java -cp out/command-center Main localhost $(PORT)
+
+
+
