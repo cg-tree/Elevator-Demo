@@ -15,4 +15,7 @@ restore-checkpoint:
 
 clean:
 	rm -rf repos
+
+build:
+	cp builds/CS460-Elevator-Control-System repos/CS460-Elevator-Control-System/Makefile && cd repos/CS460-Elevator-Control-System && make run-command-center PORT="7150"
 	
