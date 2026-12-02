@@ -17,7 +17,7 @@ clean:
 	rm -rf repos
 
 build: build-doors
-	cp builds/CS460-Elevator-Control-System repos/CS460-Elevator-Control-System/Makefile && cd repos/CS460-Elevator-Control-System && make command-center
+	cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System command-center
 
 run-passenger-facing-devices:
 	echo "not implemented"
@@ -26,7 +26,7 @@ run-control-center:
 	echo "not implemented"
 
 run-command-center:
-	cp builds/CS460-Elevator-Control-System repos/CS460-Elevator-Control-System/Makefile && cd repos/CS460-Elevator-Control-System && make run-command-center PORT="7150"
+	cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System run-command-center PORT=7150
 
 build-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 door
