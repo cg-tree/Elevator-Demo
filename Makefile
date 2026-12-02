@@ -6,7 +6,7 @@ refresh-repos-list:
 clone:repos refresh-repos-list
 	cd repos && bash ../scripts/clone-repos
 
-checkpoint:
+checkpoint:repos refresh-repos-list
 	cd repos && bash ../scripts/checkpoint-repos > ../checkpoint && \
 		cat ../checkpoint | bash ../scripts/mk-restore-checkpoint > ../scripts/restore-checkpoint 
 
