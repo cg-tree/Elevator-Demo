@@ -18,4 +18,23 @@ clean:
 
 build:
 	cp builds/CS460-Elevator-Control-System repos/CS460-Elevator-Control-System/Makefile && cd repos/CS460-Elevator-Control-System && make run-command-center PORT="7150"
-	
+
+run-passenger-facing-devices:
+	echo "not implemented"
+
+run-control-center:
+	echo "not implemented"
+
+run-command-center:
+	echo "not implemented"
+
+run-doors:
+	echo "not implemented"
+
+run-elevator-controller:
+	echo "not implemented"
+
+run-motion-mechanics:
+	echo "not implemented"
+
+
