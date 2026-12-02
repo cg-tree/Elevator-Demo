@@ -1,1 +1,1 @@
-find . -depth 1 -exec bash -c 'cd "$1" && printf "%s %s\n" "{}" "$(git rev-parse HEAD)"' \;
+find . -depth 1 -exec bash -c 'cd "$1" && printf "%s %s\n" "{}" "$(cd {}; git rev-parse HEAD)"' \;

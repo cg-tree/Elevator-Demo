@@ -1,1 +1,1 @@
-while IFS= read repo commit; do printf "cd %s && git reset --hard %s && cd ..\n" "$repo" "$commit"; done;
+while read -r repo commit; do printf "cd %s && git reset --hard %s && cd ..\n" "$repo" "$commit"; done;
