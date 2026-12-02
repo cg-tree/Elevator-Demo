@@ -1,2 +1,1 @@
-# Elevator-Demo
-# Elevator-Demo
+type make clone
