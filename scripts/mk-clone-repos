@@ -1,0 +1,1 @@
+while IFS= read url; do printf "git clone %s\n" "$url"; done;

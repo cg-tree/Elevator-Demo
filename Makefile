@@ -1,10 +1,15 @@
 repos:
-	mkdir repos
-clone:repos
+	mkdir repos;
+refresh-repos-list:
+	cat repos-list | bash scripts/mk-clone-repos > scripts/clone-repos
+
+clone:repos refresh-repos-list
 	cd repos && bash ../scripts/clone-repos
+
 checkpoint:
 	cd repos && bash ../scripts/checkpoint-repos > ../checkpoint && \
 		cat ../checkpoint | bash ../scripts/mk-restore-checkpoint > ../scripts/restore-checkpoint 
+
 restore-checkpoint:
 	cd repos && bash ../scripts/restore-checkpoint
 
