@@ -1,0 +1,8 @@
+PORT ?= 7150
+ELEVATOR ?= 1
+
+door:
+	javac -d out/door src/*/*.java ../../launchers/DoorLauncher.java
+
+run-door: door
+	java -cp out/door DoorLauncher $(PORT) $(ELEVATOR)
