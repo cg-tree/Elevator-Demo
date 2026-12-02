@@ -16,11 +16,13 @@ restore-checkpoint:
 clean:
 	rm -rf repos
 
-build: build-doors build-command-center build-motion-mechanics
+build: build-doors build-command-center build-motion-mechanics build-elevator-controller
 	echo "success"
 
 build-motion-mechanics:
 	cd repos/Elevator-Motion* && make -f ../../builds/Elevator-Motion* build
+build-elevator-controller:
+	cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController build
 
 build-command-center:
 	cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System command-center
@@ -41,7 +43,8 @@ run-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT="7150"
 
 run-elevator-controller:
-	echo "not implemented"
+	cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager
+	
 
 run-motion-mechanics:
 	echo "not implemented"
