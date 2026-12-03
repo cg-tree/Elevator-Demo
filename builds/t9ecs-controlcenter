@@ -1,0 +1,6 @@
+build:
+	javac -d out src/*/*
+
+run:
+	java -cp out/ControlCenter Main
+

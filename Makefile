@@ -20,11 +20,11 @@ clean:
 stop:
 	-pkill -f "java -cp out"
 
-build: build-doors build-command-center build-motion-mechanics build-elevator-controller
+build: build-doors build-command-center build-control-center build-motion-mechanics build-elevator-controller
 	echo "success"
 run:run-router 
 	sleep 3 && make run-subsystems #ensures router is running before launching subsystems
-run-subsystems:run-motion-mechanics run-doors run-command-center run-elevator-controller
+run-subsystems:run-motion-mechanics run-doors run-command-center run-control-center run-elevator-controller
 	echo "running-subsystems"
 
 build-motion-mechanics:
@@ -36,11 +36,13 @@ build-elevator-controller:
 build-command-center:
 	cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork command-center
 
+build-control-center:
+	cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter build
 run-passenger-facing-devices:
 	echo "not implemented"
 
 run-control-center:
-	echo "not implemented"
+	(cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter run &)
 
 run-command-center:
 	(cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork run-command-center PORT=7150 &)
