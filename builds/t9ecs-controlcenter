@@ -2,5 +2,5 @@ build:
 	javac -d out src/*/*
 
 run:
-	java -cp out/ControlCenter Main
+	java -cp out ControlCenter.Main localhost 7150
 

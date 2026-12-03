@@ -1,5 +1,6 @@
 repos:
 	mkdir repos;
+
 refresh-repos-list:
 	cat repos-list | bash scripts/mk-clone-repos > scripts/clone-repos
 
@@ -22,8 +23,10 @@ stop:
 
 build: build-doors build-command-center build-control-center build-passenger-facing-devices build-motion-mechanics build-elevator-controller
 	echo "success"
-run:run-router 
+
+run:run-router build
 	sleep 3 && make run-subsystems #ensures router is running before launching subsystems
+
 run-subsystems:run-motion-mechanics run-doors run-command-center run-control-center run-passenger-facing-devices run-elevator-controller
 	echo "running-subsystems"
 
