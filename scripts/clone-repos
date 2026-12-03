@@ -1,6 +1,6 @@
 git clone https://github.com/bsluther/Elevator-CommandCenter-fork.git
 git clone https://github.com/cg-tree/Elevator-Messages.git
-git clone https://github.com/AdityaDev12/t9ecs-controlcenter
+git clone https://github.com/bsluther/Elevator-ControlCenter-fork.git
 git clone https://github.com/cg-tree/Elevator-Motion-Simulations-Mechanics.git
 git clone https://github.com/cg-tree/Elevator-ElevatorController.git
 git clone https://github.com/trieck2004/cs460_project2

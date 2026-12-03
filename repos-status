@@ -1,10 +1,11 @@
-./Elevator-ElevatorController runs
-./t9ecs-controlcenter runs isolated demo
-./cs460_project2 runs isolated demo
+./Elevator-ElevatorController           runs 1-cabin-demo
+./cs460_project2                        runs 1-cabin-demo
+./Elevator-Motion-Simulations-Mechanics runs 1-cabin-demo
+./ecs-team9                             runs 1-cabin-demo
+./CS-481-T10-Elevator-Project           runs 1-cabin-demo
+./Elevator-CommandCenter-fork           runs 1-cabin-demo
+./Elevator-ControlCenter-fork           runs 1-cabin-demo
 ./Elevator-Messages NA
-./Elevator-Motion-Simulations-Mechanics runs isolated demo
-./ecs-team9 runs isolated demo
-./CS-481-T10-Elevator-Project runs isolated demo
-./Elevator-CommandCenter-fork runs isolated demo
 
+./t9ecs-controlcenter runs isolated demo FORKED (NO LONGER IN /repos/)
 ./CS460-Elevator-Control-System runs isolated demo FORKED (NO LONGER IN /repos/)

@@ -40,7 +40,7 @@ build-command-center:
 	cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork command-center
 
 build-control-center:
-	cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter build
+	cd repos/Elevator-ControlCenter-fork && make -f ../../builds/Elevator-ControlCenter-fork build
 
 build-passenger-facing-devices:
 	cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project build
@@ -50,7 +50,7 @@ run-passenger-facing-devices:
 	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-hall &)
 
 run-control-center:
-	(cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter run &)
+	(cd repos/Elevator-ControlCenter-fork && make -f ../../builds/Elevator-ControlCenter-fork run &)
 
 run-command-center:
 	(cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork run-command-center PORT=7150 &)
