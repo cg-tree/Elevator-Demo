@@ -66,7 +66,7 @@ run-elevator-controller:
 	
 
 run-motion-mechanics:
-	echo "not implemented"
+	(cd repos/Elevator-Motion-Simulations-Mechanics && make -f ../../builds/Elevator-Motion-Simulations-Mechanics run-motion-mechanics &)
 
 run-router:build-elevator-controller
 	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-router &)

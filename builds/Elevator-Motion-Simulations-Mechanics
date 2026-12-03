@@ -1,2 +1,7 @@
+PORT ?= 7150
+
 build:
 	javac -d out src/*/*
+
+run-motion-mechanics: build
+	java -cp out gui.GuiMain $(PORT)
