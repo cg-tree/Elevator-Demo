@@ -20,11 +20,11 @@ clean:
 stop:
 	-pkill -f "java -cp out"
 
-build: build-doors build-command-center build-control-center build-motion-mechanics build-elevator-controller
+build: build-doors build-command-center build-control-center build-passenger-facing-devices build-motion-mechanics build-elevator-controller
 	echo "success"
 run:run-router 
 	sleep 3 && make run-subsystems #ensures router is running before launching subsystems
-run-subsystems:run-motion-mechanics run-doors run-command-center run-control-center run-elevator-controller
+run-subsystems:run-motion-mechanics run-doors run-command-center run-control-center run-passenger-facing-devices run-elevator-controller
 	echo "running-subsystems"
 
 build-motion-mechanics:
@@ -38,8 +38,13 @@ build-command-center:
 
 build-control-center:
 	cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter build
+
+build-passenger-facing-devices:
+	cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project build
+
 run-passenger-facing-devices:
-	echo "not implemented"
+	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-cabin &)
+	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-hall &)
 
 run-control-center:
 	(cd repos/t9ecs-controlcenter && make -f ../../builds/t9ecs-controlcenter run &)

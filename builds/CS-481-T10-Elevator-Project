@@ -1,0 +1,13 @@
+build: cabin hall
+
+cabin:
+	javac -d team10-passenger-devices/cabin/out team10-passenger-devices/cabin/*.java team10-passenger-devices/systembus_group/*/*.java
+
+hall:
+	javac -d team10-passenger-devices/hall/out team10-passenger-devices/hall/*.java team10-passenger-devices/systembus_group/*/*.java
+
+run-cabin: cabin
+	cd team10-passenger-devices/cabin && java -cp out Main
+
+run-hall: hall
+	cd team10-passenger-devices/hall && java -cp out Main

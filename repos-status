@@ -4,7 +4,7 @@
 ./Elevator-Messages NA
 ./Elevator-Motion-Simulations-Mechanics runs isolated demo
 ./ecs-team9 runs isolated demo
-./CS-481-T10-Elevator-Project runs isolated demo. uses proprietary software bus
+./CS-481-T10-Elevator-Project runs isolated demo
 ./Elevator-CommandCenter-fork runs isolated demo
 
 ./CS460-Elevator-Control-System runs isolated demo FORKED (NO LONGER IN /repos/)

@@ -5,4 +5,4 @@ cd ./Elevator-Messages && git reset --hard a2db24a84fb3f7ae313301371130b5d6e820e
 cd ./Elevator-Motion-Simulations-Mechanics && git reset --hard 4bd2d74458bd28ab8dd4ab892f478d579064134a && cd ..
 cd ./ecs-team9 && git reset --hard 1b8538135d5f156d0cede6ea82a1e3577f610f97 && cd ..
 cd ./Elevator-CommandCenter-fork && git reset --hard 8e10692b9d02c61a421ca990f0c82b7669e20f83 && cd ..
-cd ./CS-481-T10-Elevator-Project && git reset --hard a37925809420cc3ad297381d86eedbad339413c2 && cd ..
+cd ./CS-481-T10-Elevator-Project && git reset --hard 5953d58f5e40342e1e0030b4db566ee780830449 && cd ..
