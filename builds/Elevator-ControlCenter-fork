@@ -1,6 +1,8 @@
+PORT ?= 7150
+
 build:
 	javac -d out src/*/*
 
 run:
-	java -cp out ControlCenter.Main localhost 7150
+	java -cp out ControlCenter.Main localhost $(PORT)
 

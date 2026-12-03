@@ -1,3 +1,5 @@
+PORT ?= 7150
+
 repos:
 	mkdir repos;
 
@@ -46,28 +48,28 @@ build-passenger-facing-devices:
 	cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project build
 
 run-passenger-facing-devices:
-	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-cabin &)
-	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-hall &)
+	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-cabin PORT=$(PORT) &)
+	(cd repos/CS-481-T10-Elevator-Project && make -f ../../builds/CS-481-T10-Elevator-Project run-hall PORT=$(PORT) &)
 
 run-control-center:
-	(cd repos/Elevator-ControlCenter-fork && make -f ../../builds/Elevator-ControlCenter-fork run &)
+	(cd repos/Elevator-ControlCenter-fork && make -f ../../builds/Elevator-ControlCenter-fork run PORT=$(PORT) &)
 
 run-command-center:
-	(cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork run-command-center PORT=7150 &)
+	(cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork run-command-center PORT=$(PORT) &)
 
 build-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 door
 
 run-doors:
-	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT="7150" &)
+	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT=$(PORT) &)
 
 run-elevator-controller:
-	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager &)
+	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager PORT=$(PORT) &)
 	
 
 run-motion-mechanics:
-	(cd repos/Elevator-Motion-Simulations-Mechanics && make -f ../../builds/Elevator-Motion-Simulations-Mechanics run-motion-mechanics &)
+	(cd repos/Elevator-Motion-Simulations-Mechanics && make -f ../../builds/Elevator-Motion-Simulations-Mechanics run-motion-mechanics PORT=$(PORT) &)
 
 run-router:build-elevator-controller
-	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-router &)
+	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-router PORT=$(PORT) &)
 

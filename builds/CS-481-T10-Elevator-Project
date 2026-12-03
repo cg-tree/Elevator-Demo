@@ -1,3 +1,5 @@
+PORT ?= 7150
+
 build: cabin hall
 
 cabin:
@@ -7,7 +9,7 @@ hall:
 	javac -d team10-passenger-devices/hall/out team10-passenger-devices/hall/*.java team10-passenger-devices/systembus_group/*/*.java
 
 run-cabin: cabin
-	cd team10-passenger-devices/cabin && java -cp out Main
+	cd team10-passenger-devices/cabin && java -cp out Main $(PORT)
 
 run-hall: hall
-	cd team10-passenger-devices/hall && java -cp out Main
+	cd team10-passenger-devices/hall && java -cp out Main $(PORT)
