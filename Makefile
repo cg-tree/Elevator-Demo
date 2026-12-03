@@ -16,6 +16,10 @@ restore-checkpoint:
 clean:
 	rm -rf repos
 
+# Kill java processes from a previous run, if any exist. Ignores any error pkill returns.
+stop:
+	-pkill -f "java -cp out"
+
 build: build-doors build-command-center build-motion-mechanics build-elevator-controller
 	echo "success"
 run:run-router 
