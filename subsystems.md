@@ -21,7 +21,10 @@ Repo: ecs-team9
 Team: 09
 
 ### Command Center
+Fork: Elevator-CommandCenter-fork
+- We use the fork currently. The fork updates them to us the int[] body software bus and handle Door messages 1-5.
 Repo: CS460-Elevator-Control-System
+- This is no longer in the repos directory because we use the fork instead.
 Team: 06
 
 ### Passenger Facing Devices

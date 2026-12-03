@@ -30,7 +30,7 @@ build-elevator-controller:
 	cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController build
 
 build-command-center:
-	cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System command-center
+	cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork command-center
 
 run-passenger-facing-devices:
 	echo "not implemented"
@@ -39,7 +39,7 @@ run-control-center:
 	echo "not implemented"
 
 run-command-center:
-	(cd repos/CS460-Elevator-Control-System && make -f ../../builds/CS460-Elevator-Control-System run-command-center PORT=7150 &)
+	(cd repos/Elevator-CommandCenter-fork && make -f ../../builds/Elevator-CommandCenter-fork run-command-center PORT=7150 &)
 
 build-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 door

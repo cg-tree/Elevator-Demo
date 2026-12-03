@@ -4,5 +4,5 @@ cd ./cs460_project2 && git reset --hard 882126e9c763b643f4d43943d15d6f847c32fa4a
 cd ./Elevator-Messages && git reset --hard a2db24a84fb3f7ae313301371130b5d6e820e604 && cd ..
 cd ./Elevator-Motion-Simulations-Mechanics && git reset --hard 4bd2d74458bd28ab8dd4ab892f478d579064134a && cd ..
 cd ./ecs-team9 && git reset --hard 1b8538135d5f156d0cede6ea82a1e3577f610f97 && cd ..
-cd ./CS460-Elevator-Control-System && git reset --hard a0bf46a10ef319cf1c6ee62a9b34b29ba0780f07 && cd ..
+cd ./Elevator-CommandCenter-fork && git reset --hard 8e10692b9d02c61a421ca990f0c82b7669e20f83 && cd ..
 cd ./CS-481-T10-Elevator-Project && git reset --hard a37925809420cc3ad297381d86eedbad339413c2 && cd ..
