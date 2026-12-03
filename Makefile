@@ -1,4 +1,5 @@
 PORT ?= 7150
+ELEVATOR ?= 1
 
 repos:
 	mkdir repos;
@@ -32,6 +33,15 @@ run:run-router build
 run-subsystems:run-motion-mechanics run-doors run-command-center run-control-center run-passenger-facing-devices run-elevator-controller
 	echo "running-subsystems"
 
+run-4:run-router build
+	sleep 3 && make run-shared-subsystems && for e in 1 2 3 4; do make run-elevator ELEVATOR=$$e; sleep 2; done
+
+run-shared-subsystems:run-command-center run-control-center run-passenger-facing-devices
+	echo "running-shared-subsystems"
+
+run-elevator:run-motion-mechanics run-doors run-elevator-controller
+	echo "running-elevator-$(ELEVATOR)"
+
 build-motion-mechanics:
 	cd repos/Elevator-Motion* && make -f ../../builds/Elevator-Motion* build
 
@@ -61,14 +71,14 @@ build-doors:
 	cd repos/ecs-team9 && make -f ../../builds/ecs-team9 door
 
 run-doors:
-	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT=$(PORT) &)
+	(cd repos/ecs-team9 && make -f ../../builds/ecs-team9 run-door PORT=$(PORT) ELEVATOR=$(ELEVATOR) &)
 
 run-elevator-controller:
-	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager PORT=$(PORT) &)
+	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-manager PORT=$(PORT) ELEVATOR=$(ELEVATOR) &)
 	
 
 run-motion-mechanics:
-	(cd repos/Elevator-Motion-Simulations-Mechanics && make -f ../../builds/Elevator-Motion-Simulations-Mechanics run-motion-mechanics PORT=$(PORT) &)
+	(cd repos/Elevator-Motion-Simulations-Mechanics && make -f ../../builds/Elevator-Motion-Simulations-Mechanics run-motion-mechanics PORT=$(PORT) ELEVATOR=$(ELEVATOR) &)
 
 run-router:build-elevator-controller
 	(cd repos/Elevator-ElevatorController && make -f ../../builds/Elevator-ElevatorController run-router PORT=$(PORT) &)

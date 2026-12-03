@@ -1,7 +1,8 @@
 PORT ?= 7150
+ELEVATOR ?= 1
 
 build:
 	javac -d out src/*/*
 
 run-motion-mechanics: build
-	java -cp out gui.GuiMain $(PORT)
+	java -cp out gui.GuiMain $(PORT) $(ELEVATOR)

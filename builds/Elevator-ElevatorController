@@ -1,10 +1,11 @@
 PORT ?= 7150
+ELEVATOR ?= 1
 
 build:
 	javac -d out src/*/*
 
 run-manager:
-	java -cp out elevatorcontroller/Manager $(PORT)
+	java -cp out elevatorcontroller/Manager $(PORT) $(ELEVATOR)
 
 run-router:
 	printf "start $(PORT)\n" |java -cp out bus/BusCommands
